@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Anniversary Meri Cupid_girl 💘 </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- password page -->
+    <section id="accessScreen" class="access-screen" aria-labelledby="accessTitle">
+        <div class="floating-hearts" aria-hidden="true">
+            <span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span>
+        </div>
+        <div class="access-card">
+            <div class="heart-lock" aria-hidden="true">
+                <span class="lock-shackle"></span>
+                <span class="lock-body">♥</span>
+            </div>
+            <p class="eyebrow">A LITTLE SECRET FOR MY LOVE</p>
+            <h1 id="accessTitle">Hamari Duniya</h1>
+            <p class="access-subtitle">Somethings are better discoverd then explained.</p>
+            <form id="codeForm" class="access-form">
+                <label for="secretCode">Enter the secret code</label>
+                <input id="secretCode" name="secretCode" type="password" placeholder="Your secret code"
+                    autocomplete="off" required>
+                <button type="submit">Unlock with love my Wifey <span aria-hidden="true">♡</span></button>
+                <p id="codeMessage" class="form-message" aria-live="polite"></p>
+            </form>
+            <p class="tiny-note">A little key thats open our memories.</p>
+        </div>
+    </section>
+
+    <!-- Question section-->
+    <section id="quizScreen" class="access-screen quiz-screen" aria-labelledby="quizTitle" hidden>
+        <div class="access-card quiz-card">
+            <div class="quiz-heart" aria-hidden="true">♡</div>
+            <p class="eyebrow">Ek chota sa step</p>
+            <h1 id="quizTitle">A Few Questions for You</h1>
+            <p class="access-subtitle">Sahi answer do tabhi surprise milega Darling</p>
+            <form id="quizForm" class="access-form">
+                <div id="quizProgress" class="quiz-progress" aria-live="polite"></div>
+                <div id="quizQuestions"></div>
+                <div class="quiz-actions">
+                    <button id="quizNext" type="button" hidden>Next question ♡</button>
+                    <button id="quizSubmit" type="submit" hidden>Open our story <span
+                            aria-hidden="true">♡</span></button>
+                </div>
+                <p id="quizMessage" class="form-message" aria-live="polite"></p>
+            </form>
+            <p class="tiny-note">kuch time hamari memories ke.</p>
+        </div>
+    </section>
+
+
+    <section id="chapterIndexScreen" class="access-screen index-screen" aria-labelledby="indexTitle" hidden>
+        <div class="floating-hearts" aria-hidden="true">
+            <span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span>
+        </div>
+        <div class="access-card index-card">
+            <div class="quiz-heart" aria-hidden="true">♡</div>
+            <p class="eyebrow">Amelie & Adrien
+                The first Anniversary
+            </p>
+            <h1 id="indexTitle">Table of Contents</h1>
+            <p class="access-subtitle">Kaha se padhna start karogi Mrs. Starting se ya direct chapter Choose karo gi?
+            </p>
+            <div id="chapterIndexList" class="chapter-index-list"></div>
+            <button id="openNovelButton" class="index-open-button" type="button">Open Memories♡</button>
+            <p class="tiny-note">Every chapter holds a little piece of the story</p>
+        </div>
+    </section>
+
+    <div id="novelContent" class="novel-content" hidden>
+
+        <div class="chapter-navigation">
+            <label for="chapterSelect">Jump to Chapter:</label>
+
+            <select id="chapterSelect" onchange="goToChapter()">
+                <option value="">Select a chapter</option>
+            </select>
+        </div>
+
+
+        <div class="book">
+
+            <div class="page left" onclick="prevPage()">
+                <div class="content" id="leftPage">
+                    Left Page
+                </div>
+            </div>
+
+            <div class="page right" onclick="nextPage()">
+                <div class="content" id="rightPage">
+                    Right Page
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
